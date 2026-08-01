@@ -117,6 +117,9 @@ vercel
 
 ```
 registration-wizard/
+└── .github/
+    ├── workflow
+       └── deploy.yml
 ├── package.json
 ├── vite.config.js
 ├── vercel.json
